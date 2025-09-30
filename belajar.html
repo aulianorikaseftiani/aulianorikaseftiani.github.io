@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Nusantara Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Opsional: Google Fonts untuk tampilan teks yang lebih bagus -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Explore Nusantara</h1>
+            <div class="loading-indicator">Loading...</div>
+        </div>
+    </header>
+
+    <main>
+        <div class="card-container">
+            <!-- Card 1: Gunung Merapi -->
+            <div class="card"
+                 data-title="Gunung Merapi"
+                 data-description="Gunung Merapi adalah gunung berapi paling aktif di Indonesia. Terletak di perbatasan Jawa Tengah dan Yogyakarta, gunung ini sangat dihormati dan menjadi simbol kekuatan alam."
+                 data-image="images/foto.1.jpg">
+                <img src="images/foto.1.jpg" alt="Gunung Merapi">
+                <div class="card-info">
+                    <h3>Gunung Merapi</h3>
+                </div>
+            </div>
+
+            <!-- Card 2: Gunung Rinjani -->
+            <div class="card"
+                 data-title="Gunung Rinjani"
+                 data-description="Gunung Rinjani di Lombok menawarkan pemandangan Danau Segara Anak yang ikonik di dalam kawahnya. Ini adalah tujuan favorit para pendaki dengan flora dan fauna endemik yang kaya."
+                 data-image="images/foto.2.jpg">
+                <img src="images/foto.2.jpg" alt="Gunung Rinjani">
+                <div class="card-info">
+                    <h3>Gunung Rinjani</h3>
+                </div>
+            </div>
+
+            <!-- Card 3: Gunung Bromo -->
+            <div class="card"
+                 data-title="Gunung Bromo"
+                 data-description="Gunung Bromo di Jawa Timur terkenal dengan panorama matahari terbitnya yang spektakuler, lautan pasir yang luas, dan kawah yang aktif. Daya tarik utama bagi wisatawan."
+                 data-image="images/foto.3.jpg">
+                <img src="images/foto.3.jpg" alt="Gunung Bromo">
+                <div class="card-info">
+                    <h3>Gunung Bromo</h3>
+                </div>
+            </div>
+        </div>
+
+        <button class="next-button">Next</button>
+
+        <!-- Area untuk menampilkan detail tulisan -->
+        <div id="detail-output" class="detail-box">
+            <h2 id="output-title">Klik salah satu gambar di atas untuk melihat detailnya!</h2>
+            <p id="output-description"></p>
+            <img id="output-image" src="" alt="" style="display: none;">
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

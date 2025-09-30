@@ -1,0 +1,178 @@
+ <div class="container">
+           <div class="mycard">
+                <div class="cimg">
+                <img src="images/gambar.1.jpg">
+                </div>
+                <div class="cdetail">
+                    <h2>Card no1</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure delectus tempora quasi vel cum, eos repudiandae ab assumenda officiis omnis a? Quia, itaque rem esse exercitationem animi porro libero atque?.</p>
+                </div>
+            </div>
+            <div class="mycard">
+                <div class="cimg">
+                <img src="images/gambar2.jpg">
+                </div>
+                <div class="cdetail">
+                    <h2>Card no2</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vero, provident. Aperiam nesciunt maxime sint, possimus earum, sunt doloremque maiores ipsa placeat expedita, animi esse quae minima fugiat nihil nam nostrum!.</p>
+                </div>
+            </div>
+            <div class="mycard">
+                <div class="cimg">
+                <img src="images/gambar3.jpg">
+                </div>
+                <div class="cdetail">
+                    <h2>foto no3</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates sunt perspiciatis modi aliquid. Exercitationem numquam magni odio a eligendi unde nesciunt beatae itaque ut repudiandae! Sapiente praesentium voluptates nihil voluptatum!.</p>
+                </div>
+            </div>
+            <div class="container">
+        <a href="index.html" class="Kembali Ke Halaman Utama">Kembali Ke Halaman Utama</a>
+    </div>
+        </div>
+    </body>
+</html>
+
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+body {
+    display: flex;               /* aktifkan flexbox */
+    justify-content: center;     /* pusatkan horizontal */
+    align-items: center;         /* pusatkan vertical */
+    min-height: 100vh;           /* penuh tinggi layar */
+    background-color: rgb(15, 163, 226);
+}
+
+.container {
+    position: relative;
+    max-width: 1100px;           /* pakai max-width, bukan fixed */
+    margin: auto;                /* otomatis ke tengah */
+    display: flex;
+    justify-content: center;     /* isi flex ke tengah */
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+
+.container .mycard
+{
+    position: relative;
+    max-width: 260px;
+    height: 200px;
+}
+
+.container .mycard
+{
+    position: relative;
+    max-width: 300px;
+    height: 150px;
+    background: wheat;
+    margin: 30px 10px;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 3px 5opx rgba(0,0,0,0.5);
+    transition: 0.4s ease- in-out;
+}
+.container .mycard:hover
+{
+    height: 300px;
+}
+
+.container .mycard .cimg {
+    position: relative;
+    width: 100%;        /* biar ikut lebar card */
+    height: 180px;      /* tinggi tetap, bisa kamu sesuaikan */
+    top: -40px;
+    left: 0;
+    z-index: 1;
+    box-shadow: 0 3px 20px rgba(0,0,0,0.3);
+    overflow: hidden;   /* buang gambar yang keluar */
+    border-radius: 6px;
+}
+
+.container .mycard .cimg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* isi penuh kotak, rapi */
+    border-radius: 6px;
+}
+
+
+.container .mycard .cdetail
+{
+    position: relative;
+    margin-top: -140px;
+    padding: 10px 15px;
+    text-align: center;
+    color: black;
+    font-family: monospace;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.4s ease-in-out;
+}
+
+.container .mycard:hover .cdetail
+{
+    visibility: visible;
+    opacity: 1;
+    margin-top: -50px;
+}
+
+.next{
+    height: 30px;
+    border: none;
+    color :rgb(243, 240, 241);
+    background-color: rgb(10, 172, 236);
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 40px;
+    scroll-behavior: smooth;
+    text-align: center;
+}
+
+.next:hover{
+    background-color: rgb(245, 214, 242);
+    color: rgb(57, 9, 66);
+}
+nav {
+  background-color: #007acc;
+  padding: 15px 30px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  color: #fff;
+  font-size: 24px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ffd700;
+}
+</style>

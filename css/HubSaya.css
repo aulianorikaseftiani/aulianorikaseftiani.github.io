@@ -1,0 +1,48 @@
+/* Reset default margin dan padding */
+body, h1, h2, h3, p, ul, li {
+             margin: 0;
+             padding: 0;
+         }
+         /* Style untuk container utama */
+         .contact-container {
+             text-align: center; /* Membuat konten berada di tengah horizontal */
+             padding: 20px;
+         }
+         /* Style untuk judul */
+         .contact-title {
+             font-size: 2em;
+             margin-bottom: 10px;
+         }
+         /* Style untuk deskripsi */
+         .contact-description {
+             margin-bottom: 20px;
+         }
+         /* Style untuk tombol-tombol media sosial */
+         .social-buttons {
+             display: flex;
+             justify-content: center; /* Membuat tombol berada di tengah horizontal */
+             gap: 10px; /* Jarak antar tombol */
+         }
+         .social-button {
+             display: inline-block;
+             padding: 10px 20px;
+             border: none;
+             border-radius: 5px;
+             color: white;
+             text-decoration: none;
+             font-size: 1em;
+             cursor: pointer;
+         }
+         /* Warna untuk setiap tombol */
+         .whatsapp {
+             background-color: #25D366;
+         }
+         .email {
+             background-color: #007bff;
+         }
+         .instagram {
+             background-color: #E4405F;
+         }
+         .tiktok {
+             background-color: #000000;
+         }
